@@ -179,6 +179,7 @@ Secondary melting furnaces—Tilting Rotary Furnaces (TRF) and Reverberatory fur
 - [**speth/ember**](https://github.com/speth/ember) - Quasi-one-dimensional solver for unsteady strained laminar flames, providing detailed insight into burner aerodynamics and flame stabilization.
 - [**DENG-MIT/reactorch**](https://github.com/DENG-MIT/reactorch) - A differentiable reacting flow simulation package in PyTorch, enabling gradient-based optimization of burner kinetics and flame behavior.
 - [**acuoci/OpenSMOKE**](https://github.com/acuoci/OpenSMOKE) - Numerical framework for reacting flows and complex chemical kinetics with support for large detailed reaction mechanisms.
+- [**windcicada/Hundun-Flow**](https://github.com/windcicada/Hundun-Flow) - Open-source turbulent combustion CFD simulation software (C++17/MPI-3) for high-temperature reacting flows and burner dynamics.
 
 ### Salt Flux Thermodynamics and Dross Minimization
 
@@ -204,6 +205,7 @@ Equimolar NaCl-KCl salt systems with fluoride additions (CaF₂, Na₃AlF₆ cry
 - [**powino6350/Thermal-Performance-of-a-TRF**](https://github.com/powino6350/Thermal-Performance-of-a-TRF) - Computational thermal performance study and dataset of a tilting rotary furnace (TRF) for metal recovery.
 - [**owino1212/TRF-Thermal-Optimization**](https://github.com/owino1212/TRF-Thermal-Optimization) - Mesh configurations, automation scripts and numerical simulation datasets for tilting rotary furnace thermal optimization.
 - [**Olivera19Omar/ProjectHeatBalance**](https://github.com/Olivera19Omar/ProjectHeatBalance) - Jupyter notebooks computing heat balances of an industrial melting furnace (flue gas, wall and charge losses).
+- [**tangency-labs/fieldcraft**](https://github.com/tangency-labs/fieldcraft) - Pure Rust open-source parametric multiphysics modeler covering structural mechanics, thermal conduction, and fluid dynamics.
 
 ---
 
@@ -227,6 +229,7 @@ Acquisition and processing of raw radiometric temperature matrices (degrees Cels
 - [**ESA-PhiLab/PyRawS**](https://github.com/ESA-PhiLab/PyRawS) - Algorithmic toolkit for thermal surface anomaly detection, radiance tracking, saturation handling, and high-temperature anomaly segmentation.
 - [**jpaguerre/ThRend**](https://github.com/jpaguerre/ThRend) - Infrared rendering framework for simulating LWIR thermography, heat dissipation, and synthetic thermal camera views of hot industrial bodies.
 - [**khornlund/severstal-steel-defect-detection**](https://github.com/khornlund/severstal-steel-defect-detection) - High-resolution defect segmentation models for continuous industrial metal inspection lines.
+- [**OnderT/XoFTR**](https://github.com/OnderT/XoFTR) - Cross-modal local feature matching between thermal infrared (TIR) and visible (RGB) cameras for fused furnace shell inspection.
 
 ### Industrial Surface Defect and Anomaly Detection
 
@@ -236,6 +239,7 @@ Acquisition and processing of raw radiometric temperature matrices (degrees Cels
 - [**facebookresearch/segment-anything**](https://github.com/facebookresearch/segment-anything) - SAM 2 foundation model for zero-shot image and video segmentation, enabling boundary delineation of refractory wear patterns, spalling patches, and crack contours.
 - [**vicoslab/mixed-segdec-net-comind2021**](https://github.com/vicoslab/mixed-segdec-net-comind2021) - PyTorch implementation of mixed supervision defect detection for industrial inspection, combining weakly-labeled and fully-labeled defect examples.
 - [**openvinotoolkit/openvino**](https://github.com/openvinotoolkit/openvino) - Intel toolkit for optimizing and deploying deep learning models with ultra-low latency on industrial edge CPUs, iGPUs, and VPUs.
+- [**M-3LAB/awesome-industrial-anomaly-detection**](https://github.com/M-3LAB/awesome-industrial-anomaly-detection) - Continuously updated compendium of industrial image anomaly and surface defect detection papers, benchmarks, and datasets.
 
 ---
 
@@ -300,6 +304,7 @@ Data-driven furnace monitoring, anomaly detection, digital twins and process mod
 - [**vtavakkoli/eaf-cognitive-twin**](https://github.com/vtavakkoli/eaf-cognitive-twin) - Agentic AI control layer for an Electric Arc Furnace digital twin with simulation and training tools.
 - [**jialianzhang/Converter_Model**](https://github.com/jialianzhang/Converter_Model) - Coupled-reaction converter process model predicting bath temperature, metal and slag composition, with test suite (Chinese).
 - [**JinsuKim-1102/RHF-HPO**](https://github.com/JinsuKim-1102/RHF-HPO) - Hybrid rotary hearth furnace model for carbon control under limited data.
+- [**WenjieDu/PyPOTS**](https://github.com/WenjieDu/PyPOTS) - Python toolkit with 50+ SOTA ML/DL algorithms for partially-observed time series, suited for furnace telemetry with thermocouple dropouts.
 
 ---
 
@@ -313,6 +318,8 @@ Plant-floor telemetry acquisition from furnace PLCs (Siemens S7, Allen-Bradley, 
 - [**gijzelaerr/python-snap7**](https://github.com/gijzelaerr/python-snap7) - Python wrapper for Snap7, allowing direct native Ethernet communication with Siemens S7-300, S7-400, S7-1200, and S7-1500 PLCs without OPC-UA overhead.
 - [**pymodbus-dev/pymodbus**](https://github.com/pymodbus-dev/pymodbus) - Full-featured Modbus protocol stack in Python supporting Modbus TCP and RTU, widely used for connecting digital pyrometers, gas analyzers, and thermocouples.
 - [**suoten/ProtoForge**](https://github.com/suoten/ProtoForge) - Hardware-free industrial protocol simulation framework for 28+ protocols (Modbus, Siemens S7, OPC-UA) to test SCADA and telemetry pipelines without live plant risks.
+- [**eclipse-zenoh/zenoh**](https://github.com/eclipse-zenoh/zenoh) - Rust-based Eclipse protocol unifying pub/sub, storage, and edge queries for low-latency industrial plant telemetry.
+- [**emqx/emqx**](https://github.com/emqx/emqx) - High-throughput distributed MQTT broker connecting IIoT edge gateways, furnace sensors, and real-time analytics pipelines.
 
 ### SCADA Visualization and Time-Series Historians
 
@@ -321,6 +328,8 @@ Plant-floor telemetry acquisition from furnace PLCs (Siemens S7, Allen-Bradley, 
 - [**taosdata/TDengine**](https://github.com/taosdata/TDengine) - Purpose-built, high-throughput time-series database engineered for high-frequency sensor readings, burner telemetry, and process historians.
 - [**pnoker/iot-dc3**](https://github.com/pnoker/iot-dc3) - Open-source Industrial IoT platform connecting physical devices to AI agents with 30+ protocol drivers and real-time event streaming.
 - [**dgiot/dgiot**](https://github.com/dgiot/dgiot) - Lightweight industrial IoT platform supporting Modbus, OPC-UA, MQTT, and high-concurrency device management.
+- [**timescale/timescaledb**](https://github.com/timescale/timescaledb) - High-performance time-series database packaged as a PostgreSQL extension for industrial process historians and real-time analytics.
+- [**questdb/questdb**](https://github.com/questdb/questdb) - Columnar high-speed time-series database engineered for high-frequency sensor ingestion and real-time SQL telemetry queries.
 
 ---
 
